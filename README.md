@@ -3,8 +3,8 @@
 Capstone Project for DS2002 Fall 2026. We pulled Bart Torvik season ratings and broke it up into daily files, as well as ESPN box scores for every game involving an ACC team. We then loaded these into an SQLite database for analysis, and answered six questions using SQL. The database was then published using an API.
 
 ## Team
--Ben Freilich
--Thomas Snyder
+- Ben Freilich
+- Thomas Snyder
 
 ## Presentation Video
 
@@ -49,7 +49,7 @@ The notebook clones the repo, reads the raw files, rebuilds acc.db, and pushes n
 | player_games | 4,460 | player per game | game_id, athlete_id |
 
 ## Repo layout
-- notebooks/Team_Notebook.ipynb is the full pipeline, the six questions, charts, decision log, and reflection
+- notebooks/Team_Notebook.ipynb is the full pipeline, the six questions, charts, and the decision log. The reflection is further down in the README
 - acc.db is the database created in our notebook that our answers and API come from
 - api/ holds the code for the api, main.py, and requirements.txt for the API
 - raw/torvik and raw/espn hold the raw downloads
