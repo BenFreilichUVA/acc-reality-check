@@ -59,5 +59,5 @@ The notebook clones the repo, reads the raw files, rebuilds acc.db, and pushes n
 
 ## Data notes
 - California's November 2 win over Adams State is kept in the database. Adams State is not Division I and as such it has no Torvik rating. Because of this, we made the decision to have it left out of the opponent rating averages and the Q6 test.
-- One Western Carolina box score is two points short of the official score because a basket was credited to the team rather than a player. We use the official score for points and wins and the box score for shooting and possessions.  One Western Carolina box score is two points short of the official score because a basket was credited to the team rather than an individual player. We use the official score for points and wins and the box score for shooting and possessions.
+- One Western Carolina box score is two points short of the official score because a basket was credited to the team rather than an individual player. We use the official score for points and wins and the box score for shooting and possessions.
 - Every data change is listed with its row count in the decision log, section 5 of the notebook.
