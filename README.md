@@ -70,6 +70,7 @@ The biggest gap between our numbers and Torvik's came in the difference between 
 ### 5. Teamwork
 We divided the teamwork almost as evenly as possible with both of us picking up some slack when the others were swamped with travel or other finals. Ben started off the project while Tommy was finishing up a very big exam and paper, then we worked at an even pace through the rest of final season. Tommy finished tying up loose ends on the project and editing the video and files while Ben was dealing with wisdom teeth removal at home. 
 Tommy: I once again enjoyed working with Ben and was incredibly impressed with his technical ability. I got stuck on a few problems and turned to his code to jog my memory of what to do. 
+Ben: I enjoyed working with Tommy on this project just as I did with the last one. He was a dependable teammate and was more than willing to accommodate getting things done earlier so I could rest after my procedure, which really meant a lot to me. He handily took care of the ESPN data extraction and transformation, which was something I had struggled with.
 
 ## Data notes
 - California's November 2 win over Adams State is kept in the database. Adams State is not Division I and as such it has no Torvik rating. Because of this, we made the decision to have it left out of the opponent rating averages and the Q6 test.
