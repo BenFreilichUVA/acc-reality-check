@@ -8,7 +8,7 @@ Capstone Project for DS2002 Fall 2026. We pulled Bart Torvik season ratings and 
 
 ## Presentation Video
 
-(Link Pasted here)
+https://drive.google.com/file/d/1dgVCpIZLMd3zss0IYbXC0xTfTOyyti9T/view?usp=sharing
 
 ## API
 
