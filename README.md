@@ -26,7 +26,7 @@ https://ds2002benf.pythonanywhere.com (interactive docs are available at /docs)
 The API only reads the acc database, the code for the API is main.py in the API folder
 
 ## Sources
-- **Bart Torvik season ratings bundle**, https://barttorvik.com/timemachine/bundles/2027_team_results_daily.zip, downloaded December 15, 2026. Covers every day from November 1 to December 14. As mentioned in class, Torvik blocks Colab requests, so the file is downloaded in a browser and saved in raw/torvik.
+- **Bart Torvik season ratings bundle**, https://barttorvik.com/timemachine/bundles/2027_team_results_daily.zip, downloaded December 15, 2026. Covers every day from November 1 to December 14. As mentioned in class, Torvik blocks Colab requests, so the file is downloaded in a browser and saved in raw/torvik. The bundle is Torvik's daily archive of https://barttorvik.com/2027_team_results.csv, the file named in the assignment, with one copy of it for every day of the season. We checked it against the copies we saved on November 18, 21, 24, and 27, and they matched exactly.
 - **ESPN scoreboard and box score API**, https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball, pulled December 15, 2026 for every date from November 1 to December 14. Raw responses are saved in raw/espn.
 
 Both sources stop at a December 14, 2026 cutoff, so rerunning the notebook gives the same results.
